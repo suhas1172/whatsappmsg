@@ -8,6 +8,6 @@ time.sleep(5)
 print("running")
 
 for i in range(10):
-    pg.write("I love you")
+    pg.write("Helloo this is me ")
     time.sleep(0.5)
     pg.press("Enter")
